@@ -39,7 +39,7 @@
   "//devDependencies": "Browser libraries only. Their shipped files are vendored into outputs/vendor/ and served statically, so the serverless runtime must not install them.",
   "devDependencies": {
     "@tabler/icons-webfont": "3.49.0",
-    "dompurify": "^3.5.0",
-    "marked": "^18.3.0"
+    "dompurify": "^3.5.1",
+    "marked": "^18.4.0"
   }
 }
